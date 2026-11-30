@@ -26,7 +26,7 @@
 <a href="https://trendshift.io/repositories/88268?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-88268" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/88268" alt="DuarteSantos8%2FopenGym | Trendshift" width="250" height="55"/></a>
 <a href="https://trendshift.io/repositories/88268?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-88268" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/88268/weekly?language=JavaScript" alt="DuarteSantos8%2FopenGym | Trendshift" width="250" height="55"/></a>
 
-[官网](https://opengym.ch) · [在线演示](https://opengym.ch/demo/) · [路线图](ROADMAP.md) · [更新日志](CHANGELOG.md)
+[官网](https://opengym.ch) · [在线演示](https://ihaerin.github.io/opengym/#/home) · [路线图](ROADMAP.md) · [更新日志](CHANGELOG.md)
 
 <a href="https://buymeacoffee.com/duartesantos"><img src="assets/readme/badge-coffee.svg" alt="请我喝杯咖啡" height="40"></a>
 <a href="https://ko-fi.com/opengym"><img src="assets/readme/badge-kofi.svg" alt="在 Ko-fi 支持 openGym" height="40"></a>
@@ -41,7 +41,7 @@ openGym 运行在你自己的设备上，把数据保存在由你掌控的文件
 
 无需在别人的服务器上注册账号，没有订阅、广告或遥测。执行一次 `docker compose up` 就能运行。
 
-如果想先体验再安装，可以打开[浏览器在线演示](https://opengym.ch/demo/)，它是真实应用，预置了示例数据。
+如果想先体验再安装，可以打开[浏览器在线演示](https://ihaerin.github.io/opengym/#/home)，它是真实应用，预置了示例数据。
 
 ## 功能
 
